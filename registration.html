@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>แดชบอร์ดรับสมัคร ก.ค.ศ. · EduPass E-Vote</title>
+<link rel="icon" href="./assets/vote-logo.png">
+<style>@font-face{font-family:'Anuphan';src:url('./assets/Anuphan-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}</style>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px}
+.t th,.t td{padding:14px 16px;text-align:left;border-bottom:1px solid #E6E8EC}
+.t thead th{font-weight:600;color:#4A5160;background:#F7F8FA;font-size:14px}
+.t tbody tr:last-child td{border-bottom:0}
+</style>
+<style>[hidden]{display:none!important}@media (max-width:900px){main{padding:28px 28px 40px !important}}@media (max-width:600px){main{padding:20px 16px 32px !important}h1{font-size:26px !important}nav{padding:16px !important;gap:14px !important}}</style>
+</head>
+<body>
+<div style="--p: #01568D; --pd: #013A60; --s: #FFCC03; --sink: #3D2E00; --acc: #DEF2FF; --surf: #F4F4F4; font-family: 'Anuphan', sans-serif; min-height: 100vh; background: var(--surf); color: #1A1F2B; display: flex; flex-wrap: wrap; align-items: stretch">
+  <nav aria-label="เมนูหลัก" style="flex: 1 1 240px; max-width: 100%; background: var(--pd); color: #fff; padding: 28px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+    <div style="display: flex; align-items: center; gap: 12px; padding: 0 8px">
+      <img src="./assets/vote-logo.png" alt="" style="width: 48px; height: 48px; flex: none">
+      <div style="display: flex; flex-direction: column">
+        <span style="font-weight: 700; font-size: 18px">EduPass E-Vote</span>
+        <span style="font-size: 13px; color: #C9D6E8">Admin ก.ค.ศ.</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <span style="font-size: 12px; letter-spacing: .08em; color: #AFC0D8; padding: 0 12px">แดชบอร์ดภาพรวม</span>
+      <a href="./registration.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px; border-radius: 12px; background: rgba(255,255,255,.14); font-weight: 600">
+        <span style="width: 26px; height: 26px; border-radius: 8px; background: var(--s); color: var(--sink); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">1</span>รับสมัครคณะกรรมการ</a>
+      <a href="./verification.html" style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px; border-radius: 12px; color: #DCE6F3">
+        <span style="width: 26px; height: 26px; border-radius: 8px; border: 1px solid #7F95B5; display: flex; align-items: center; justify-content: center; font-size: 13px">2</span>ตรวจสอบและยืนยันสิทธิ</a>
+      <a href="./voting.html" style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px; border-radius: 12px; color: #DCE6F3">
+        <span style="width: 26px; height: 26px; border-radius: 8px; border: 1px solid #7F95B5; display: flex; align-items: center; justify-content: center; font-size: 13px">3</span>การลงคะแนน</a>
+    </div>
+    <div style="margin-top: auto; font-size: 13px; color: #C9D6E8; padding: 12px; border-radius: 12px; background: rgba(255,255,255,.08)">ทุกคนเข้าดูแดชบอร์ดได้ · ข้อมูลในหน้านี้เป็นข้อมูลตัวอย่าง</div>
+  </nav>
+
+  <main style="flex: 999 1 560px; min-width: 0; padding: 32px 40px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+    <header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 15px; color: var(--p); font-weight: 600">ระบบ 1 · สมัครคณะกรรมการ</span>
+        <h1 style="margin: 0; font-size: 34px; line-height: 1.25; color: var(--pd)">แดชบอร์ดภาพรวมผู้สมัคร</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <span style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; background: #E3F5E8; color: #1D6B37; font-size: 14px; font-weight: 600">
+            <span style="width: 8px; height: 8px; border-radius: 50%; background: #2E9E5B"></span>เปิดรับสมัคร</span>
+          <span style="font-size: 14px; color: #5B6475">อัปเดตล่าสุด 14 ธ.ค. 2569 · 16:00 น.</span>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5B6475">ประเภทผู้แทน
+          <select style="min-height: 44px; min-width: 200px; padding: 0 12px; border: 1px solid #D5DAE2; border-radius: 10px; background: #fff; font: inherit; font-size: 15px; color: #1A1F2B">
+            <option>ทั้งหมด</option><option>ผู้แทนข้าราชการครู</option><option>ผู้แทนผู้บริหารสถานศึกษา</option>
+          </select></label>
+        <a href="#" style="align-self: flex-end; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; background: var(--p); color: #fff; font-weight: 600; font-size: 15px">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"></path><path d="m7 10 5 5 5-5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg>ส่งออกรายงาน</a>
+      </div>
+    </header>
+
+    <section aria-label="ตัวเลขสรุป" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+      <div style="background: var(--p); color: #fff; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px">จำนวนผู้สมัคร</span>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
+        <span style="font-size: 40px; font-weight: 700; line-height: 1">1,248</span>
+        <span style="font-size: 14px; color: #D8E6F5">คน · ทุกประเภทผู้แทน</span>
+      </div>
+      <div style="background: #fff; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #E6E8EC">
+        <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #4A5160">ตรวจสอบแล้ว · ได้รับอนุมัติ</span>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></div>
+        <span style="font-size: 40px; font-weight: 700; line-height: 1; color: #1D6B37">812</span>
+        <span style="font-size: 14px; color: #5B6475">65.1% ของผู้สมัคร</span>
+      </div>
+      <div style="background: #fff; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #E6E8EC">
+        <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #4A5160">ตรวจสอบแล้ว · ไม่ได้รับอนุมัติ</span>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg></div>
+        <span style="font-size: 40px; font-weight: 700; line-height: 1; color: #B4380B">96</span>
+        <span style="font-size: 14px; color: #5B6475">7.7% ของผู้สมัคร</span>
+      </div>
+      <div style="background: #fff; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #E6E8EC">
+        <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #4A5160">ยังไม่ได้รับการตรวจสอบ</span>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div>
+        <span style="font-size: 40px; font-weight: 700; line-height: 1; color: #8A5A00">340</span>
+        <span style="font-size: 14px; color: #5B6475">27.2% ของผู้สมัคร</span>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 420px; min-width: 0; background: #fff; border-radius: 18px; padding: 24px; border: 1px solid #E6E8EC; display: flex; flex-direction: column; gap: 18px">
+        <h2 style="margin: 0; font-size: 20px; color: var(--pd)">สถานะการตรวจสอบคุณสมบัติ (Admin หน่วยงาน)</h2>
+        <div role="img" aria-label="สัดส่วนสถานะ: เสร็จสิ้น 908, อยู่ระหว่างตรวจสอบ 130, รอตรวจสอบ 152, เอกสารมีปัญหา 58" style="display: flex; height: 22px; border-radius: 999px; overflow: hidden; gap: 3px">
+          <div style="width: 72.8%; background: #2E9E5B"></div>
+          <div style="width: 10.4%; background: var(--p)"></div>
+          <div style="width: 12.2%; background: #F5B800"></div>
+          <div style="width: 4.6%; background: #D64545"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+          <div style="display: flex; gap: 10px; align-items: flex-start"><span style="width: 12px; height: 12px; border-radius: 4px; background: #2E9E5B; margin-top: 6px"></span><div style="display: flex; flex-direction: column"><span style="font-size: 15px; color: #4A5160">ตรวจสอบคุณสมบัติเสร็จสิ้น</span><span style="font-size: 22px; font-weight: 700">908</span></div></div>
+          <div style="display: flex; gap: 10px; align-items: flex-start"><span style="width: 12px; height: 12px; border-radius: 4px; background: var(--p); margin-top: 6px"></span><div style="display: flex; flex-direction: column"><span style="font-size: 15px; color: #4A5160">อยู่ระหว่างตรวจสอบ</span><span style="font-size: 22px; font-weight: 700">130</span></div></div>
+          <div style="display: flex; gap: 10px; align-items: flex-start"><span style="width: 12px; height: 12px; border-radius: 4px; background: #F5B800; margin-top: 6px"></span><div style="display: flex; flex-direction: column"><span style="font-size: 15px; color: #4A5160">รอตรวจสอบ</span><span style="font-size: 22px; font-weight: 700">152</span></div></div>
+          <div style="display: flex; gap: 10px; align-items: flex-start"><span style="width: 12px; height: 12px; border-radius: 4px; background: #D64545; margin-top: 6px"></span><div style="display: flex; flex-direction: column"><span style="font-size: 15px; color: #4A5160">เอกสารมีปัญหา</span><span style="font-size: 22px; font-weight: 700">58</span></div></div>
+        </div>
+      </div>
+      <div style="flex: 1 1 420px; min-width: 0; background: #fff; border-radius: 18px; padding: 24px; border: 1px solid #E6E8EC; display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap"><h2 style="margin: 0; font-size: 20px; color: var(--pd)">ผู้สมัครรายวัน</h2><span style="font-size: 14px; color: #5B6475">10 วันล่าสุด · คน</span></div>
+        <div role="img" aria-label="กราฟแท่งจำนวนผู้สมัครรายวัน 10 วันล่าสุด" style="display: flex; align-items: flex-end; gap: 10px; height: 170px; border-bottom: 1px solid #E6E8EC">
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">42</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 16%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">68</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 26%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">95</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 37%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">120</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 46%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">88</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 34%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">134</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 52%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">156</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 60%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">142</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 55%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">190</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #01568D; height: 73%"></div>
+            </div>
+          
+            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; height: 100%">
+              <span style="font-size: 12px; color: #4A5160">213</span>
+              <div style="width: 100%; max-width: 34px; border-radius: 8px 8px 0 0; background: #FFCC03; height: 82%"></div>
+            </div>
+          
+        </div>
+        <div style="display: flex; gap: 10px">
+          <span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">5</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">6</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">7</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">8</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">9</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">10</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">11</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">12</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">13</span><span style="flex: 1; text-align: center; font-size: 12px; color: #5B6475">14</span>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: #fff; border-radius: 18px; border: 1px solid #E6E8EC; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+        <h2 style="margin: 0; font-size: 20px; color: var(--pd)">รายชื่อผู้สมัครล่าสุด</h2>
+        <div role="group" aria-label="กรองตามสถานะ" style="display: flex; flex-wrap: wrap; gap: 8px">
+          
+            <button type="button" data-filter="ทั้งหมด" aria-pressed="true" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #01568D; background: #01568D; color: #fff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">ทั้งหมด</button>
+          
+            <button type="button" data-filter="รอตรวจสอบ" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DAE2; background: #fff; color: #2A3140; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">รอตรวจสอบ</button>
+          
+            <button type="button" data-filter="อยู่ระหว่างตรวจสอบ" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DAE2; background: #fff; color: #2A3140; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">อยู่ระหว่างตรวจสอบ</button>
+          
+            <button type="button" data-filter="เอกสารมีปัญหา" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DAE2; background: #fff; color: #2A3140; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">เอกสารมีปัญหา</button>
+          
+            <button type="button" data-filter="เสร็จสิ้น" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DAE2; background: #fff; color: #2A3140; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">เสร็จสิ้น</button>
+          
+        </div>
+      </div>
+      <div style="overflow-x: auto">
+        <table class="t" style="min-width: 760px">
+          <thead><tr>
+            <th scope="col" style="width: 24%">ผู้สมัคร</th>
+            <th scope="col" style="width: 26%">หน่วยงาน</th>
+            <th scope="col" style="width: 16%">เอกสารแนบ</th>
+            <th scope="col" style="width: 14%">วันที่สมัคร</th>
+            <th scope="col" style="width: 20%">สถานะ</th>
+          </tr></thead>
+          <tbody>
+            
+              <tr data-status="อยู่ระหว่างตรวจสอบ">
+                <th scope="row" style="font-weight: 600">นางสาวกานต์ธิดา ศรีสุข<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนข้าราชการครู</div></th>
+                <td>สพป.เชียงใหม่ เขต 1</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">14 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #DEF2FF; color: #013A60">อยู่ระหว่างตรวจสอบ</span></td>
+              </tr>
+            
+              <tr data-status="รอตรวจสอบ">
+                <th scope="row" style="font-weight: 600">นายธนพล วงศ์ใหญ่<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนผู้บริหารสถานศึกษา</div></th>
+                <td>สพม.กรุงเทพมหานคร เขต 2</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">14 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #FFF4D6; color: #7A4F00">รอตรวจสอบ</span></td>
+              </tr>
+            
+              <tr data-status="เอกสารมีปัญหา">
+                <th scope="row" style="font-weight: 600">นางพิมพ์ชนก ใจดี<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนข้าราชการครู</div></th>
+                <td>สพป.ขอนแก่น เขต 3</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">13 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #FDE8E8; color: #B42318">เอกสารมีปัญหา</span></td>
+              </tr>
+            
+              <tr data-status="เสร็จสิ้น">
+                <th scope="row" style="font-weight: 600">นายวีระ แก้วมณี<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนข้าราชการครู</div></th>
+                <td>สพม.สงขลา สตูล</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">13 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #E3F5E8; color: #1D6B37">เสร็จสิ้น</span></td>
+              </tr>
+            
+              <tr data-status="เสร็จสิ้น">
+                <th scope="row" style="font-weight: 600">นางสาวอรุณี ทองคำ<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนผู้บริหารสถานศึกษา</div></th>
+                <td>สพป.นครราชสีมา เขต 4</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">12 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #E3F5E8; color: #1D6B37">เสร็จสิ้น</span></td>
+              </tr>
+            
+              <tr data-status="รอตรวจสอบ">
+                <th scope="row" style="font-weight: 600">นายสมชาย ประเสริฐ<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนข้าราชการครู</div></th>
+                <td>สพป.อุบลราชธานี เขต 1</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">12 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #FFF4D6; color: #7A4F00">รอตรวจสอบ</span></td>
+              </tr>
+            
+              <tr data-status="อยู่ระหว่างตรวจสอบ">
+                <th scope="row" style="font-weight: 600">นางวรรณา สุขสวัสดิ์<div style="font-size: 13px; color: #5B6475; font-weight: 400">ผู้แทนข้าราชการครู</div></th>
+                <td>สพม.ลำปาง ลำพูน</td>
+                <td><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--p); font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>ก.ค.ศ. 16 (PDF)</span></td>
+                <td style="color: #4A5160">11 ธ.ค. 69</td>
+                <td><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #DEF2FF; color: #013A60">อยู่ระหว่างตรวจสอบ</span></td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+document.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){
+var f=b.getAttribute('data-filter'),all=f==='ทั้งหมด';
+document.querySelectorAll('[data-filter]').forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on);
+x.style.background=on?'var(--p)':'#fff';x.style.color=on?'#fff':'#2A3140';x.style.borderColor=on?'var(--p)':'#D5DAE2';});
+document.querySelectorAll('tr[data-status]').forEach(function(r){r.style.display=(all||r.getAttribute('data-status')===f)?'':'none';});
+});});
+</script>
+</body>
+</html>
